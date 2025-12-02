@@ -1,0 +1,77 @@
+# Build artifacts
+bin/
+obj/
+*.dll
+*.exe
+*.log
+*.pdb
+*.cache
+*.db
+*.db-shm
+*.db-wal
+
+# User-specific files
+*.user
+*.suo
+*.csproj.user
+*.vspscc
+*.vssscc
+
+# IDE folders
+.vscode/
+.vs/
+.idea/
+*.swp
+
+# ASP.NET Core config
+appsettings.*.json
+secrets.json
+
+# NuGet packages
+*.nupkg
+packages/
+.nuget/
+
+# Logs and temp
+*.log
+*.tmp
+*.bak
+*.old
+
+# OS-specific
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+.DS_Store
+
+# Rider / JetBrains
+*.sln.iml
+.idea/
+
+# Test results
+TestResults/
+*.coverage
+*.coveragexml
+
+# Publish output
+publish/
+wwwroot/dist/
+wwwroot/node_modules/
+
+# Node/npm (if using frontend)
+node_modules/
+npm-debug.log
+yarn-error.log
+package-lock.json
+
+# Docker artifacts
+*.tar
+*.gz
+*.container
+docker-compose.override.yml
+
+# Others
+.env
+.env.*
+*.sqlite
+*.sqlite3
